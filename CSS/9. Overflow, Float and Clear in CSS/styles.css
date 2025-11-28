@@ -1,0 +1,45 @@
+/* OverFlow: Visible (default), hidden, scroll, auto */
+.container1{
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+
+    /* Overflow: visible */
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    overflow: auto;
+    
+    text-align: justify;
+}
+
+/* Float: left, right, none, inherit */
+.container2{
+    text-align: justify;
+    overflow: auto;
+
+    .img1{
+        float: right;
+    }
+}
+
+.container3{
+    text-align: justify;
+
+    .img2{
+        float: left;
+    }
+}
+
+
+/* Clear: left, right, both, none, inherit */
+.container4{
+    text-align: justify;
+
+    .img2{
+        float: left;
+    }
+}
+.p1{
+    clear: left;
+}
+

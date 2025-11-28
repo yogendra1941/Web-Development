@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box2{
+    padding: 60px;
+}
+
+div{
+    border: 12px solid greenyellow;
+    padding: 10px 40px;
+    /* paddind: top, right, bottom, left */
+    
+    margin: 40px 40px;
+    width: 250px;
+    height: 250px;
+}

@@ -1,0 +1,29 @@
+index.html
+style.css
+script.js
+
+url (Uniform Resource Locator):
+    https://eduction.webDev.edu/FullStack
+
+    https: Protocol
+    webDev: Server/Domain Name
+    eduction: Sub-Domain
+    .edu: TLD (TOp Level Domain)
+    FullStack: Page
+
+    Protocol: A set of rules/instructions
+    >> http: hyper text transfer Protocol
+    >> https: hyper text transfer Protocol secure
+    >> ftp: file transfer Protocol
+    >> smtp: simple mail transfer Protocol
+    >> tcp: transmission control Protocol
+    >> udp: userdatagram Protocol
+    >> ip: internet Protocol
+
+    http --- SSL (Secure Socket Layer) Certification ---> https
+
+    TLD: 
+     >> .edu: eduction
+     >> .in: India
+     >> .com: commercial
+     >> .uk: United Kingdom

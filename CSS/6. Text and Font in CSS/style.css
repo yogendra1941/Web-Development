@@ -1,0 +1,33 @@
+h1{
+    color: palevioletred;
+    background-color: darkslategrey;
+
+    /* text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: red; */
+
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p{
+    text-align: justify;
+}
+
+#p1{
+    text-indent: 40px;
+    letter-spacing: 0.09rem;
+    line-height: 25px;
+    word-spacing: 2px;
+}
+
+#p3{
+    color: transparent;
+    text-shadow: 3px 3px 1px red;
+    /* offset-x | offset-y | blur-radius | color */
+}
+
+a{
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-decoration-color: red;
+}

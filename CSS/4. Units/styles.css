@@ -1,0 +1,31 @@
+ main{
+    border: 2px solid brown;
+    /* border-radius: 5%; */
+    width: 50%;
+    /* %, vw (view width), vh (view height), px (pixxels), em, rem  */
+
+    /* width: 50vw; */
+ }
+
+ /* html{
+    font-size: 1em;
+ } */
+
+ section{
+    border: 4px dotted green;
+    /* height: 150vh; */
+    width: 70vw;
+ }
+
+ body{
+    font-size: 2em;
+ }
+
+ header{
+    font-size: 2em;
+ }
+
+ h2{
+    /* font-size: 30px; */
+    font-size: 4rem;
+ }

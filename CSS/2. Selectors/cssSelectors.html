@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="cssSelectors.css">
+</head>
+<body>
+    <!-- 
+    >> Element Selector
+    >> ID Selector
+    >> Class Selector
+    >> Nested Selector
+    >> Universal Selector
+    >> Descendant Selector
+    >> Direct Child Selector
+    -->
+
+    <header>
+        <h1>Selectors in CSS</h1>
+    </header>
+
+    <main>
+        <article id="elementSel">
+            <h2 class="heading">Element Selector:</h2>
+            <p id="p1Id">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque deserunt consectetur doloribus odit, harum ex dignissimos praesentium velit aliquid temporibus.</p>
+        </article>
+
+        <article id="idSel">
+            <h2 class="heading">ID Selector:</h2>
+            <p id="p2Id">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum ea quasi rem quis accusantium soluta itaque quam iste expedita dolore?</p>
+        </article>
+
+        <article id="classSel">
+            <h2 class="heading">Class Selector:</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse quo nesciunt deserunt provident? Sequi fugiat molestiae obcaecati ex odio culpa!</p>
+        </article>
+
+        <article id="univSel">
+            <h2>Nested Selector:</h2>
+            <p id="nestedId" class="nestedClass">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, error odit. Id blanditiis, nostrum, sunt vero amet maxime maiores debitis, aliquam doloribus in nulla ut!</p>
+        </article>
+
+        <article id="descSel">
+            <h2>Descendant Selector</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo, vero molestias tempora repudiandae nemo consectetur ad dignissimos. Modi officiis earum adipisci eaque, at praesentium dignissimos?</p>
+            <section>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, recusandae.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, recusandae.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, recusandae.</p>
+            </section>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente, sequi tenetur harum fugiat facere, rem, saepe repellendus repudiandae tempora excepturi animi non eos ab consequuntur.</p>
+        </article>
+
+        <article id="dirSel">
+            <h2>Direct Child Selector</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo, vero molestias tempora repudiandae nemo consectetur ad dignissimos. Modi officiis earum adipisci eaque, at praesentium dignissimos?</p>
+            <section>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, recusandae.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, recusandae.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, recusandae.</p>
+            </section>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente, sequi tenetur harum fugiat facere, rem, saepe repellendus repudiandae tempora excepturi animi non eos ab consequuntur.</p>
+        </article>
+    </main>
+</body>
+</html>
